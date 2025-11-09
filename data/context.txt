@@ -1,0 +1,35 @@
+Sarvesh Udapurkar is a recent graduate with a Bachelor of Engineering in Computer Science
+from P. R. Pote College of Engineering and Management (CGPA: 9.28, Aggregate: 82.58%).
+Throughout his academic career, he has demonstrated strong academic performance, achieving
+a 68.15% in HSC (Ushabai Deshmukh Junior College) and an 84.00% in SSC (Gurukul Public School).
+
+Sarvesh possesses a well-rounded skillset encompassing both technical and soft skills.
+He is proficient in leadership, communication, and self-motivation. Additionally, he is
+skilled in graphic design using Canva and MS-Office. Notably, Sarvesh has gained expertise
+in the GenAI Tech Stack, including LangChain, HuggingFace, and Retrieval Augmentation
+Generation (RAG).
+
+Currently, Sarvesh is interning at Tata Consultancy Services (TCS) where he has been involved
+in several projects. He played a key role in developing Proof of Concept (POC) for OpenScenario
+for ADAS applications, creating two scenarios (Pedestrian and FEB) using XML coding and ASAM tags.
+Furthermore, he applied Deep Learning, Machine Learning, Prompting Principles, and Vector Databases
+in various projects. Impressively, Sarvesh also developed three Generative AI projects utilizing
+Open Source APIs like Google Gemini and OpenAI. He further demonstrated his teamwork abilities
+by designing the User Interface (UI) for ADAS HILs Automation Framework using Python for frontend
+development.
+
+Sarvesh has a strong track record of project development. During his internship at GenAI, he
+developed an Image Researcher project using LangChain and Google Gemini Vision Pro. This project
+allows users to input a prompt and upload an image to retrieve relevant information. In his final
+year project, he tackled stress management by developing a Stress Monitoring and Management System
+leveraging the Naive Bayes algorithm. This system achieved higher accuracy rates compared to other
+unsupervised algorithms, potentially enabling users to identify stress early on. For his personal
+project, TrendyTechieNews, Sarvesh built a dynamic news website that integrates APIs for real-time
+updates using HTML, CSS, and JavaScript. The website showcases top headlines, trending general news,
+and the latest business news from around the globe.
+
+Sarvesh actively participates in extracurricular activities. He participated in the HACKATHON of
+KAVACH 2023, submitting solutions for the presented problems. He also served as a Class Representative
+at PRPCEM from February 2020 to December 2023. Additionally, Sarvesh completed the Google Bard Generative
+AI Masterclass certification course on Udemy in May 2024 and received "Excellent" feedback from his mentor
+during his internship.
